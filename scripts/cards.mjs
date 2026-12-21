@@ -68,7 +68,7 @@ async function gql(query, variables) {
 
 async function fetchData() {
   const { viewer } = await gql(`{ viewer { login name createdAt
-    repositoriesContributedTo(includeUserRepositories: false, contributionTypes: [COMMIT, PULL_REQUEST, REPOSITORY]) { totalCount } } }`);
+    repositoriesContributedTo(includeUserRepositories: true, contributionTypes: [COMMIT, PULL_REQUEST, REPOSITORY]) { totalCount } } }`);
 
   // Contributions, year by year since joining (a collection spans at most one year).
   const start = new Date(viewer.createdAt);
@@ -125,7 +125,7 @@ async function fetchData() {
   } while (after);
 
   return {
-    name: viewer.name || viewer.login,
+    name: process.env.CARDS_NAME || viewer.name || viewer.login,
     login: viewer.login,
     joinedYear: start.getFullYear(),
     contributedTo: viewer.repositoriesContributedTo.totalCount,
@@ -190,7 +190,7 @@ function overviewCard(t, d) {
     ["Commits", fmt(d.totals.commits), "all time"],
     ["Pull requests", fmt(d.totals.prs), `${fmt(d.totals.reviews)} reviewed`],
     ["Repositories", fmt(d.repos.total), `${fmt(d.repos.private)} private`],
-    ["Contributed to", fmt(d.contributedTo), "other repositories"],
+    ["Contributed to", fmt(d.contributedTo), "repositories"],
   ];
   const tw = 148, gap = 10, x0 = 28, ty = 84;
   const tileSvg = tiles.map(([label, value, sub], i) => {

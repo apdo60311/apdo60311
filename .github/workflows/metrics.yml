@@ -30,6 +30,7 @@ jobs:
     env:
       HAS_TOKEN: ${{ secrets.METRICS_TOKEN != '' }}
       CARDS_THEME: midnight
+      CARDS_NAME: Abdelrhman Moataz
     steps:
       - name: Check for METRICS_TOKEN
         if: env.HAS_TOKEN != 'true'
