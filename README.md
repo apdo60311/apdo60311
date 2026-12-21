@@ -48,14 +48,23 @@
 ## GitHub activity
 
 <p align="center">
-  <img src="metrics/overview.svg" alt="Overview of contributions, repositories and contribution calendar" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="metrics/overview-light.svg" />
+    <img src="metrics/overview-dark.svg" alt="Contributions, commits, pull requests and repositories, including private work" width="100%" />
+  </picture>
 </p>
 <p align="center">
-  <img src="metrics/languages.svg" alt="Most used languages" width="49%" />
-  <img src="metrics/habits.svg" alt="Coding habits" width="49%" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="metrics/activity-light.svg" />
+    <img src="metrics/activity-dark.svg" alt="Contributions in the last year" width="100%" />
+  </picture>
 </p>
-
-<p align="center"><sub>Counts both public and private repositories. Updated daily by a GitHub Action.</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="metrics/languages-light.svg" />
+    <img src="metrics/languages-dark.svg" alt="Languages across all repositories" width="100%" />
+  </picture>
+</p>
 
 ## Featured projects
 

@@ -1,9 +1,11 @@
 name: Profile metrics
 
-# Renders the SVG cards shown in README.md.
+# Renders the stat cards in metrics/ with scripts/cards.mjs.
 # Uses METRICS_TOKEN (a personal access token with `repo` + `read:user`)
 # so the numbers include private repositories and private contributions.
-# Only totals are rendered: no private repository names appear in the cards.
+# Only totals are drawn: no private repository names appear in the cards.
+#
+# Change the look by setting CARDS_THEME below: midnight, github or dracula.
 
 on:
   schedule:
@@ -13,6 +15,7 @@ on:
     branches: [main, profile-refresh]
     paths:
       - ".github/workflows/metrics.yml"
+      - "scripts/cards.mjs"
 
 permissions:
   contents: write
@@ -26,69 +29,36 @@ jobs:
     runs-on: ubuntu-latest
     env:
       HAS_TOKEN: ${{ secrets.METRICS_TOKEN != '' }}
+      CARDS_THEME: midnight
     steps:
       - name: Check for METRICS_TOKEN
         if: env.HAS_TOKEN != 'true'
         run: |
           echo "::notice::METRICS_TOKEN is not set yet. Add it under Settings > Secrets and variables > Actions, then re-run this workflow."
 
-      # Overview: contributions, commits, PRs, issues, repositories, lines changed, contribution calendar
-      - name: Overview card
+      - uses: actions/checkout@v4
         if: env.HAS_TOKEN == 'true'
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/overview.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: apdo60311
-          template: classic
-          base: header, activity, community, repositories, metadata
-          base_hireable: no
-          repositories: 200
-          repositories_forks: no
-          config_timezone: Africa/Cairo
-          plugin_lines: yes
-          plugin_lines_sections: base
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          committer_branch: ${{ github.ref_name }}
-          committer_message: "chore: update overview metrics [skip ci]"
 
-      # Languages across public + private repositories (totals only)
-      - name: Languages card
+      - uses: actions/setup-node@v4
         if: env.HAS_TOKEN == 'true'
-        uses: lowlighter/metrics@latest
         with:
-          filename: metrics/languages.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: apdo60311
-          template: classic
-          base: ""
-          repositories: 200
-          repositories_forks: no
-          config_timezone: Africa/Cairo
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_details: percentage
-          plugin_languages_limit: 8
-          plugin_languages_ignored: html, css, scss, dockerfile, makefile, procfile
-          committer_branch: ${{ github.ref_name }}
-          committer_message: "chore: update language metrics [skip ci]"
+          node-version: 22
 
-      # Coding habits from recent activity (times of day, recent languages)
-      - name: Habits card
+      - name: Render cards
         if: env.HAS_TOKEN == 'true'
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/habits.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: apdo60311
-          template: classic
-          base: ""
-          config_timezone: Africa/Cairo
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 30
-          plugin_habits_facts: no
-          plugin_habits_charts: yes
-          committer_branch: ${{ github.ref_name }}
-          committer_message: "chore: update habits metrics [skip ci]"
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: node scripts/cards.mjs
+
+      - name: Commit cards
+        if: env.HAS_TOKEN == 'true'
+        run: |
+          git add metrics
+          if git diff --cached --quiet; then
+            echo "Cards unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update profile cards [skip ci]"
+          git push
