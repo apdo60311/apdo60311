@@ -1,0 +1,65 @@
+name: Profile metrics
+
+# Renders the stat cards in metrics/ with scripts/cards.mjs.
+# Uses METRICS_TOKEN (a personal access token with `repo` + `read:user`)
+# so the numbers include private repositories and private contributions.
+# Only totals are drawn: no private repository names appear in the cards.
+#
+# Change the look by setting CARDS_THEME below: midnight, github or dracula.
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # daily, 05:00 Cairo time
+  workflow_dispatch:
+  push:
+    branches: [main, profile-refresh]
+    paths:
+      - ".github/workflows/metrics.yml"
+      - "scripts/cards.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    env:
+      HAS_TOKEN: ${{ secrets.METRICS_TOKEN != '' }}
+      CARDS_THEME: midnight
+      CARDS_NAME: Abdelrhman Moataz
+    steps:
+      - name: Check for METRICS_TOKEN
+        if: env.HAS_TOKEN != 'true'
+        run: |
+          echo "::notice::METRICS_TOKEN is not set yet. Add it under Settings > Secrets and variables > Actions, then re-run this workflow."
+
+      - uses: actions/checkout@v4
+        if: env.HAS_TOKEN == 'true'
+
+      - uses: actions/setup-node@v4
+        if: env.HAS_TOKEN == 'true'
+        with:
+          node-version: 22
+
+      - name: Render cards
+        if: env.HAS_TOKEN == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: node scripts/cards.mjs
+
+      - name: Commit cards
+        if: env.HAS_TOKEN == 'true'
+        run: |
+          git add metrics
+          if git diff --cached --quiet; then
+            echo "Cards unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update profile cards [skip ci]"
+          git push
