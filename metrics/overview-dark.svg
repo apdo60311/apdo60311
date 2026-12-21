@@ -11,7 +11,7 @@
     <circle cx="780" cy="-20" r="140" fill="url(#ov-glow)"/><circle cx="40" cy="266" r="110" fill="url(#ov-glow2)"/>
   </g>
   <rect x="0.5" y="0.5" width="839" height="235" rx="15.5" fill="none" stroke="#24305a"/>
-  <text x="28" y="44" fill="#e8ecf8" font-size="22" font-weight="700">Abdelrhman moataz</text>
+  <text x="28" y="44" fill="#e8ecf8" font-size="22" font-weight="700">Abdelrhman Moataz</text>
   <text x="28" y="66" fill="#8f9bc2" font-size="13">@apdo60311 · on GitHub since 2020</text>
   <rect x="644" y="30" width="168" height="26" rx="13" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.09"/>
   <circle cx="660" cy="43" r="4" fill="url(#ov-accent)"/>
@@ -34,8 +34,8 @@
   <text x="518" y="161" fill="#8f9bc2" font-size="11.5">56 private</text>
   <rect x="660" y="84" width="148" height="88" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.09"/>
   <text x="676" y="110" fill="#8f9bc2" font-size="12.5">Contributed to</text>
-  <text x="676" y="142" fill="url(#ov-accent)" font-size="28" font-weight="700">4</text>
-  <text x="676" y="161" fill="#8f9bc2" font-size="11.5">other repositories</text>
+  <text x="676" y="142" fill="url(#ov-accent)" font-size="28" font-weight="700">39</text>
+  <text x="676" y="161" fill="#8f9bc2" font-size="11.5">repositories</text>
   <circle cx="32" cy="200" r="4" fill="#8b5cf6"/>
   <text x="44" y="204" fill="#e8ecf8" font-size="13">Current streak 15 days</text>
   <circle cx="230" cy="200" r="4" fill="#22d3ee"/>
