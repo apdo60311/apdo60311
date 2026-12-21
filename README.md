@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm Abdelrhman Moataz</h1>
 
 <p align="center">
-  Backend and database engineer building at <a href="https://ethereals.software/">Ethereal</a>, Egypt.<br/>
-  I design scalable backends, distributed systems and the databases behind them.
+  I am a passionate backend engineer and database specialist, deeply curious about technology and dedicated to mastering the art of software engineering. My journey revolves around creating scalable applications, exploring cutting-edge tech, and sharing knowledge with others.
 </p>
 
 <p align="center">
@@ -65,17 +64,6 @@
     <img src="metrics/languages-dark.svg" alt="Languages across all repositories" width="100%" />
   </picture>
 </p>
-
-## Featured projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Goha Restaurant](https://github.com/apdo60311/Goha-restaurant) | Multi-role restaurant and café management system (cashier, admin, owner), built with DDD and clean architecture | TypeScript |
-| [Survey Pro API](https://github.com/apdo60311/survey-pro-api) | Survey API with JWT role-based auth, many question types and file storage | C#, .NET Core, MongoDB |
-| [Hermes](https://github.com/apdo60311/hermes_application) | University management app for academic communication and collaboration | Dart, Flutter |
-| [Kafka + Elasticsearch](https://github.com/apdo60311/kafka-elastic-search) | Streaming data from Kafka into Elasticsearch with a sink connector | Docker, Kafka, Elasticsearch |
-| [Scheduler Simulator](https://github.com/apdo60311/scheduler_simulator) | CPU scheduling simulator with live process visualization and performance stats | C++ |
-| [Regression Analyzer](https://github.com/apdo60311/regression-analyzer) | Web app to upload datasets, train regression models and evaluate them | Python, Flask |
 
 ## Achievements
 
