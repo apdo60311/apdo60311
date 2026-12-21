@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="188" viewBox="0 0 840 188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="lg-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#131c3a"/></linearGradient>
+    <linearGradient id="lg-accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <radialGradient id="lg-glow"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.28"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lg-glow2"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <clipPath id="lg-clip"><rect width="840" height="188" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#lg-clip)">
+    <rect width="840" height="188" fill="url(#lg-bg)"/>
+    <circle cx="780" cy="-20" r="140" fill="url(#lg-glow)"/><circle cx="40" cy="218" r="110" fill="url(#lg-glow2)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="187" rx="15.5" fill="none" stroke="#24305a"/>
+  <rect x="28" y="22" width="4" height="16" rx="2" fill="url(#lg-accent)"/>
+  <text x="42" y="35" fill="#e8ecf8" font-size="15" font-weight="600">Languages across all my repositories</text>
+  <text x="812" y="35" fill="#8f9bc2" font-size="12.5" text-anchor="end">91 repositories, public and private</text>
+  <clipPath id="lg-bar"><rect x="28" y="58" width="784" height="12" rx="6"/></clipPath>
+  <g clip-path="url(#lg-bar)"><rect x="28.00" y="58" width="532.37" height="12" fill="#3178c6"/><rect x="560.37" y="58" width="179.12" height="12" fill="#00B4AB"/><rect x="739.48" y="58" width="12.64" height="12" fill="#3572A5"/><rect x="752.12" y="58" width="11.58" height="12" fill="#f1e05a"/><rect x="763.70" y="58" width="11.00" height="12" fill="#4F5D95"/><rect x="774.70" y="58" width="10.58" height="12" fill="#f7523f"/><rect x="785.28" y="58" width="9.47" height="12" fill="#89e051"/><rect x="794.76" y="58" width="5.30" height="12" fill="#b07219"/><rect x="800.06" y="58" width="11.94" height="12" fill="#8f9bc2"/></g>
+  <circle cx="34" cy="98" r="5.5" fill="#3178c6"/>
+  <text x="48" y="102" fill="#e8ecf8" font-size="13.5">TypeScript</text>
+  <text x="265.3333333333333" y="102" fill="#8f9bc2" font-size="13" text-anchor="end">67.9%</text>
+  <circle cx="295.3333333333333" cy="98" r="5.5" fill="#00B4AB"/>
+  <text x="309.3333333333333" y="102" fill="#e8ecf8" font-size="13.5">Dart</text>
+  <text x="526.6666666666666" y="102" fill="#8f9bc2" font-size="13" text-anchor="end">22.8%</text>
+  <circle cx="556.6666666666666" cy="98" r="5.5" fill="#3572A5"/>
+  <text x="570.6666666666666" y="102" fill="#e8ecf8" font-size="13.5">Python</text>
+  <text x="788" y="102" fill="#8f9bc2" font-size="13" text-anchor="end">1.6%</text>
+  <circle cx="34" cy="124" r="5.5" fill="#f1e05a"/>
+  <text x="48" y="128" fill="#e8ecf8" font-size="13.5">JavaScript</text>
+  <text x="265.3333333333333" y="128" fill="#8f9bc2" font-size="13" text-anchor="end">1.5%</text>
+  <circle cx="295.3333333333333" cy="124" r="5.5" fill="#4F5D95"/>
+  <text x="309.3333333333333" y="128" fill="#e8ecf8" font-size="13.5">PHP</text>
+  <text x="526.6666666666666" y="128" fill="#8f9bc2" font-size="13" text-anchor="end">1.4%</text>
+  <circle cx="556.6666666666666" cy="124" r="5.5" fill="#f7523f"/>
+  <text x="570.6666666666666" y="128" fill="#e8ecf8" font-size="13.5">Blade</text>
+  <text x="788" y="128" fill="#8f9bc2" font-size="13" text-anchor="end">1.3%</text>
+  <circle cx="34" cy="150" r="5.5" fill="#89e051"/>
+  <text x="48" y="154" fill="#e8ecf8" font-size="13.5">Shell</text>
+  <text x="265.3333333333333" y="154" fill="#8f9bc2" font-size="13" text-anchor="end">1.2%</text>
+  <circle cx="295.3333333333333" cy="150" r="5.5" fill="#b07219"/>
+  <text x="309.3333333333333" y="154" fill="#e8ecf8" font-size="13.5">Java</text>
+  <text x="526.6666666666666" y="154" fill="#8f9bc2" font-size="13" text-anchor="end">0.7%</text>
+  <circle cx="556.6666666666666" cy="150" r="5.5" fill="#8f9bc2"/>
+  <text x="570.6666666666666" y="154" fill="#e8ecf8" font-size="13.5">Other</text>
+  <text x="788" y="154" fill="#8f9bc2" font-size="13" text-anchor="end">1.5%</text>
+</svg>
