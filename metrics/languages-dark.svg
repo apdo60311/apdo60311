@@ -15,10 +15,10 @@
   <text x="42" y="35" fill="#e8ecf8" font-size="15" font-weight="600">Languages across all my repositories</text>
   <text x="812" y="35" fill="#8f9bc2" font-size="12.5" text-anchor="end">93 repositories, public and private</text>
   <clipPath id="lg-bar"><rect x="28" y="58" width="784" height="12" rx="6"/></clipPath>
-  <g clip-path="url(#lg-bar)"><rect x="28.00" y="58" width="496.59" height="12" fill="#3178c6"/><rect x="524.59" y="58" width="218.23" height="12" fill="#00B4AB"/><rect x="742.81" y="58" width="11.81" height="12" fill="#3572A5"/><rect x="754.62" y="58" width="11.04" height="12" fill="#f1e05a"/><rect x="765.66" y="58" width="10.28" height="12" fill="#4F5D95"/><rect x="775.95" y="58" width="9.89" height="12" fill="#f7523f"/><rect x="785.83" y="58" width="8.62" height="12" fill="#89e051"/><rect x="794.45" y="58" width="4.96" height="12" fill="#b07219"/><rect x="799.41" y="58" width="12.59" height="12" fill="#8f9bc2"/></g>
+  <g clip-path="url(#lg-bar)"><rect x="28.00" y="58" width="497.09" height="12" fill="#3178c6"/><rect x="525.09" y="58" width="217.85" height="12" fill="#00B4AB"/><rect x="742.93" y="58" width="11.79" height="12" fill="#3572A5"/><rect x="754.72" y="58" width="11.02" height="12" fill="#f1e05a"/><rect x="765.75" y="58" width="10.26" height="12" fill="#4F5D95"/><rect x="776.01" y="58" width="9.87" height="12" fill="#f7523f"/><rect x="785.88" y="58" width="8.60" height="12" fill="#89e051"/><rect x="794.48" y="58" width="4.95" height="12" fill="#b07219"/><rect x="799.43" y="58" width="12.57" height="12" fill="#8f9bc2"/></g>
   <circle cx="34" cy="98" r="5.5" fill="#3178c6"/>
   <text x="48" y="102" fill="#e8ecf8" font-size="13.5">TypeScript</text>
-  <text x="265.3333333333333" y="102" fill="#8f9bc2" font-size="13" text-anchor="end">63.3%</text>
+  <text x="265.3333333333333" y="102" fill="#8f9bc2" font-size="13" text-anchor="end">63.4%</text>
   <circle cx="295.3333333333333" cy="98" r="5.5" fill="#00B4AB"/>
   <text x="309.3333333333333" y="102" fill="#e8ecf8" font-size="13.5">Dart</text>
   <text x="526.6666666666666" y="102" fill="#8f9bc2" font-size="13" text-anchor="end">27.8%</text>
